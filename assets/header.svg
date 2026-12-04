@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="220" viewBox="0 0 854 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f2027"/>
+      <stop offset="0.5" stop-color="#203a43"/>
+      <stop offset="1" stop-color="#2c5364"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" opacity="0.45"
+        d="M0 0H854V180Q640 215 427 185T0 195Z">
+    <animate attributeName="d" dur="12s" repeatCount="indefinite"
+      values="M0 0H854V180Q640 215 427 185T0 195Z;M0 0H854V195Q640 170 427 195T0 180Z;M0 0H854V180Q640 215 427 185T0 195Z"/>
+  </path>
+  <path fill="url(#bg)" d="M0 0H854V170Q640 200 427 172T0 182Z">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 0H854V170Q640 200 427 172T0 182Z;M0 0H854V182Q640 160 427 182T0 168Z;M0 0H854V170Q640 200 427 172T0 182Z"/>
+  </path>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#ffffff" text-anchor="middle">
+    <text x="427" y="88" font-size="48" font-weight="700">Hi, I'm Paul</text>
+    <text x="427" y="128" font-size="20" font-weight="500" fill="#7dd3fc" letter-spacing="2">BACKEND &amp; CLOUD DEVELOPER</text>
+  </g>
+</svg>
